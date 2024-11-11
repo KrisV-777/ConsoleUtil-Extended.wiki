@@ -1,6 +1,6 @@
 The Custom Console framework enables versatile interactions with the Console, with its primary feature being the ability to create new console commands through simple `.yaml` configuration files.
 
-# Creating a new Console Command
+# Adding a new Console Command
 To add a custom console command, all you need to do is to create a new `.yaml` file in `Data\SKSE\CustomConsole`. The `.yaml` files are case-insensitive. Structure the file's content as described below. (Fields marked with a star (`*`) are mandatory.)
 
 ## Configuration Fields
