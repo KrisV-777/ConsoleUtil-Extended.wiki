@@ -49,9 +49,19 @@ subs:
         type: ObjectReference
         selected: true
         required: true
-        help: The reference point near which to spawn the Sweetrolls
+        help: The reference near which to spawn the Sweetrolls
       - name: count
         type: int
         default: 0
         help: Specifies the number of Sweetrolls to spawn
+  - name: DuplicateCandy
+    alias: dupe
+    func: DuplicateSweetrolls
+    help: Duplicates all Sweetrolls in the targets inventory!
+    args:
+      - name: reference
+        type: ObjectReference
+        selected: true
+        required: true
+        help: The reference which's candy to duplicate
 ```
