@@ -29,7 +29,7 @@ To add a custom console command, all you need to do is to create a new `.yaml` f
       - `bool`
       - `float`
       - `String`
-      - A papyrus class (e.g. `Form`, `Actor`, `ObjectReference`, `Keyword`, etc.)
+      - A papyrus base-class (e.g. `Form`, `Actor`, `ObjectReference`, `Keyword`, etc.)
 
 
 ## Example Config
