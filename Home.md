@@ -15,7 +15,7 @@ To add a custom console command, all you need to do is to create a new `.yaml` f
   * `alias`: An optional shorthand for the subcommand. Must also be unique within the file.
   * `func*`: The Papyrus function to be called. This function must be defined in the .psc script specified in the script field.
     - Ensure the function is flagged `global`
-    - The functions returns a response `String`
+    - The functions return is printed as a response into the console.
   * `help`: A brief description of what this subcommand/function does.
   * `args`: A list of arguments for the function, specified in the order required by the function. Each argument includes the following fields:
     * `name*`: The argument’s name.
