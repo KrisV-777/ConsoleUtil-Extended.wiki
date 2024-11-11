@@ -23,9 +23,11 @@ To add a custom console command, all you need to do is to create a new `.yaml` f
     * `alias`: An optional shorthand name to refer to the argument. Must begin with -.
     * `help`: A brief description of what the argument does.
     * `default`:  A default value, used if the user does not specify one.
-    * `selected`: Indicates whether the currently selected reference can be used to populate this argument. **Default: false**.
-    * `required`: Indicates if this argument is necessary for command execution. **Default: true**.
+    * `selected`: Indicates whether the currently selected reference can be used to populate this argument.
+      - **Default: false**
+    * `required`: Indicates if this argument is necessary for command execution.
       - It is recommended to define the `default` field for *optional* arguments.
+      - **Default: true**
     * `type`: Specifies the argument type. Available options include:
       - `int`
       - `bool`
