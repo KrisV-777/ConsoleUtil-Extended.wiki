@@ -28,7 +28,7 @@ To add a custom console command, all you need to do is to create a new `.yaml` f
     * `required`: Indicates if this argument is necessary for command execution.
       - It is recommended to define the `default` field for *optional* arguments.
       - **Default: true**
-    * `type`: Specifies the argument type. Available options include:
+    * `type*`: Specifies the argument type. Available options include:
       - `int`
       - `bool`
       - `float`
