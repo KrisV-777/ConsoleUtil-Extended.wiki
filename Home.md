@@ -7,7 +7,7 @@ To add a custom console command, all you need to do is to create a new `.yaml` f
 
 * `version*`: Specifies the API version. Set this to `1`.
 * `name*`: The command's name, which acts as a prefix for referencing your script. This name must be unique.
-* `alias`: An optional shorthand for referencing your command.
+* `alias`: An optional shorthand for referencing your command. Must be unique.
 * `script*`: The name of the `.psc` script file (without extension) that contains the callback functions executed when one of your commands is called.
 * `help`: An optional short description offering an overview over your commands.
 * `subs*`: A list of one or more subcommands. Each subcommand is defined by the following fields:
